@@ -1,0 +1,297 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8f8;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #c5192d;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd5da;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    background: linear-gradient(135deg, #c5192d, #ed5263);
+    color: white;
+    min-height: 430px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+}
+
+.banner-texto {
+    max-width: 550px;
+}
+
+.banner-texto h2 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.banner-texto p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.banner-imagem img {
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.botao {
+    display: inline-block;
+    background-color: white;
+    color: #c5192d;
+    padding: 13px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #ffe0e3;
+    transform: scale(1.05);
+}
+
+/* PADRÃO DAS SEÇÕES */
+
+.objetivo,
+.problemas,
+.solucoes,
+.importancia {
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.objetivo > *,
+.problemas > *,
+.solucoes > * {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.objetivo h2,
+.problemas h2,
+.solucoes h2,
+.importancia h2 {
+    color: #c5192d;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* OBJETIVO */
+
+.objetivo {
+    background-color: white;
+}
+
+.objetivo p {
+    max-width: 850px;
+    font-size: 18px;
+    margin: auto;
+    color: #555;
+}
+
+/* PROBLEMAS */
+
+.problemas {
+    background-color: #fff0f1;
+}
+
+.descricao {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(197,25,45,0.08);
+    border-bottom: 5px solid #c5192d;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(197,25,45,0.15);
+}
+
+.card h3 {
+    color: #c5192d;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* SOLUÇÕES */
+
+.solucoes {
+    background-color: white;
+}
+
+.card-solucao {
+    background-color: #fff6f6;
+    border-left: 5px solid #c5192d;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card-solucao:hover {
+    transform: translateY(-6px);
+    background-color: #ffe9eb;
+}
+
+.card-solucao h3 {
+    color: #c5192d;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+/* IMPORTÂNCIA */
+
+.importancia {
+    background: linear-gradient(135deg, #c5192d, #e74759);
+    color: white;
+    padding: 75px 15%;
+}
+
+.importancia h2 {
+    color: white;
+}
+
+.importancia p {
+    font-size: 18px;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+.importancia h3 {
+    margin-top: 30px;
+    font-size: 24px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+    color: #ff6878;
+}
+
+footer p {
+    margin: 8px;
+    color: #ddd;
+}
+
+/* CELULARES E TABLETS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .banner {
+        flex-direction: column;
+        gap: 35px;
+        padding: 50px 20px;
+    }
+
+    .banner-texto h2 {
+        font-size: 34px;
+    }
+
+    .banner-imagem img {
+        width: 180px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .objetivo,
+    .problemas,
+    .solucoes,
+    .importancia {
+        padding: 50px 20px;
+    }
+
+    .objetivo h2,
+    .problemas h2,
+    .solucoes h2,
+    .importancia h2 {
+        font-size: 27px;
+    }
+}
